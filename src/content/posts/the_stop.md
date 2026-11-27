@@ -1,7 +1,7 @@
 ---
 title: 句号
 published: 2026-11-27
-description: 过去，现在，与未来的交界地'
+description: 过去，现在，与未来的交界地
 image: ''
 tags: [随笔]
 category: '文学'
