@@ -3,7 +3,7 @@ title: 数学建模 入门级教学
 published: 2025-10-10
 description: 三天三夜啊———
 tags: [数学建模, 竞赛]
-category: 
+category: '科技'
 draft: false
 ---
 

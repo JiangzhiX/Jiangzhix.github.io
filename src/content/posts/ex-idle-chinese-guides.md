@@ -3,7 +3,7 @@ title: 最终推进ee5k
 published: 2024-12-14
 description: ex-Idle 2k→5k 阶段的中文攻略
 tags: [exponential-idle, 指数增量, 翻译]
-category: 
+category: '科技' 
 draft: false
 ---
 

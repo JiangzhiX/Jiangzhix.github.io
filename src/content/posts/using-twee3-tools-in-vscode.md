@@ -3,7 +3,7 @@ title: VS Code + Tweego + SugarCube 部署
 published: 2025-06-15
 description: 在 Vscode 上用 Twee3 插件
 tags: [Visual Studio Code, Tweego, SugarCube, Twine]
-category: 
+category: '科技'
 draft: false
 ---
 

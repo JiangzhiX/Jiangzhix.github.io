@@ -3,7 +3,7 @@ title: Updata - Hello World
 published: 2026-11-27
 description: Hexo是什么东西
 tags: [随笔, Hexo, 折腾]
-category: 
+category:  '科技'
 draft: false
 ---
 
